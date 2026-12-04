@@ -85,6 +85,8 @@
     - [強大的AI協作工作流任務清單範本](https://github.com/YuYue71/ai-task-brief)
   - `2026/06/24`
     - [清除緩存的腳本](https://github.com/YuYue71/0s/blob/main/tool/clear_folders.bat)
+  - `2026/12/04`
+    - [新增 鐵鎚守衛英雄傳II 自破解存檔](存檔類/鐵鎚守衛英雄傳II破解存檔)
 
 ---
 
